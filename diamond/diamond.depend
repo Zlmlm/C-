@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1776087171 source:c:\users\27085\desktop\codeblocks\diamond\main.cpp
+	<iostream>
+	<cmath>
+
